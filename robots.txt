@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hasanhalaby.github.io/hijab-face-shape-guide/sitemap.xml
